@@ -1,5 +1,5 @@
-<H3>M AADHAVAN NAGARAJAN</H3>
-<H3>212225040001</H3>
+<H3>M Akbar I</H3>
+<H3>212224230014</H3>
 <H3>EX. NO.3</H3>
 <H3>DATE:04/12/2026</H3>
 <H2 aligh = center> Implementation of MLP for a non-linearly separable data</H2>
